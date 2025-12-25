@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/bulkhead-pattern/common-dto/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/bulkhead-pattern/product-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/bulkhead-pattern/rating-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/bulkhead-pattern/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/bulkhead-pattern/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/circuit-breaker-pattern/common-dto/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/circuit-breaker-pattern/product-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/circuit-breaker-pattern/rating-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/circuit-breaker-pattern/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/circuit-breaker-pattern/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rate-limiter-pattern/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retry-pattern/common-dto/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retry-pattern/product-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retry-pattern/rating-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retry-pattern/retry-pattern-e2e-tests/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retry-pattern/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/retry-pattern/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/timeout-pattern/common-dto/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/timeout-pattern/product-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/timeout-pattern/rating-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/timeout-pattern/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/timeout-pattern/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/timeout-pattern/timeout-pattern-e2e-tests/src/main/java" charset="UTF-8" />
+  </component>
+</project>

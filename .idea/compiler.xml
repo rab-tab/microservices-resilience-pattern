@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="rating-service" />
+        <module name="common-dto (3)" />
+        <module name="common-dto (1)" />
+        <module name="common-dto (2)" />
+        <module name="rate-limiter" />
+        <module name="retry-pattern-e2e-tests" />
+        <module name="product-service (1)" />
+        <module name="product-service" />
+        <module name="product-service (2)" />
+        <module name="product-service (3)" />
+        <module name="timeout-pattern-e2e-tests" />
+        <module name="common-dto" />
+        <module name="rating-service (1)" />
+        <module name="rating-service (2)" />
+        <module name="rating-service (3)" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="common-dto" options="-parameters" />
+      <module name="common-dto (1)" options="-parameters" />
+      <module name="common-dto (2)" options="-parameters" />
+      <module name="common-dto (3)" options="-parameters" />
+      <module name="product-service" options="-parameters" />
+      <module name="product-service (1)" options="-parameters" />
+      <module name="product-service (2)" options="-parameters" />
+      <module name="product-service (3)" options="-parameters" />
+      <module name="rate-limiter" options="-parameters" />
+      <module name="rating-service" options="-parameters" />
+      <module name="rating-service (1)" options="-parameters" />
+      <module name="rating-service (2)" options="-parameters" />
+      <module name="rating-service (3)" options="-parameters" />
+      <module name="retry-pattern" options="" />
+      <module name="retry-pattern-e2e-tests" options="-parameters" />
+      <module name="timeout-pattern-e2e-tests" options="-parameters" />
+    </option>
+  </component>
+</project>

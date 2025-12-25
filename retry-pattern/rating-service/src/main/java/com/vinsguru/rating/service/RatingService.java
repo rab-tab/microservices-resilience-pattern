@@ -1,0 +1,55 @@
+package com.vinsguru.rating.service;
+
+import com.vinsguru.dto.ProductRatingDto;
+import com.vinsguru.dto.ReviewDto;
+import org.springframework.stereotype.Service;
+
+import jakarta.annotation.PostConstruct;
+import java.util.List;
+import java.util.Map;
+
+@Service
+public class RatingService {
+
+    private Map<Integer, ProductRatingDto> map;
+
+    @PostConstruct
+    private void init(){
+
+        // product 1
+        var ratingDto1 = ProductRatingDto.of(4.5,
+                List.of(
+                        ReviewDto.of("vins", "guru", 1, 5, "excellent"),
+                        ReviewDto.of("marshall", "mathers", 1, 4, "decent")
+                )
+        );
+
+        // product 2
+        var ratingDto2 = ProductRatingDto.of(4,
+                List.of(
+                        ReviewDto.of("slim", "shady", 2, 5, "best"),
+                        ReviewDto.of("fifty", "cent", 2, 3, "")
+                )
+        );
+        //product 4
+        var ratingDto4 = ProductRatingDto.of(4.5,
+                List.of(
+                        ReviewDto.of("vins", "guru", 1, 5, "excellent"),
+                        ReviewDto.of("marshall", "mathers", 1, 4, "decent")
+                )
+        );
+
+        // map as db
+        this.map = Map.of(
+                1, ratingDto1,
+                2, ratingDto2,
+                4,ratingDto4
+        );
+
+    }
+
+    public ProductRatingDto getRatingForProduct(int productId) {
+        return this.map.getOrDefault(productId, new ProductRatingDto());
+    }
+
+}
